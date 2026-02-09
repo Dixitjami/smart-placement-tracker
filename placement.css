@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    background: whitesmoke;
+    margin: 0;
+    padding: 20px;
+    color: darkslategray;
+}
+
+/* Headings */
+h1, h2 {
+    text-align: center;
+    color: navy;
+    margin-bottom: 15px;
+}
+
+/* Sections */
+section {
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px lightgray;
+}
+
+.form-area {
+    background: aliceblue;
+}
+
+.summary-area {
+    background: lavender;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: center;
+}
+
+.summary-area div {
+    flex: 1;
+}
+
+.list-area {
+    background: honeydew;
+}
+
+/* Form Layout */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid rgb(240, 0, 0);
+    border-radius: 5px;
+}
+
+.primary-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 8px 16px;
+    background: navy;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background: midnightblue;
+}
+
+
+#cardContainer {
+    display: grid;
+    gap: 15px;
+}
+
+.app-card {
+    background: snow;
+    padding: 15px;
+    border-left: 5px solid slategray;
+    border-radius: 6px;
+    position: relative;
+}
+
+.status-tag {
+    padding: 3px 8px;
+    border-radius: 12px;
+    color: white;
+    font-size: 12px;
+}
+
+.pending { background: darkorange; }
+.cleared { background: seagreen; }
+.rejected { background: maroon; }
+
+.delete-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    background: maroon;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: darkred;
+}
