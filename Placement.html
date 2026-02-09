@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Placement Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Smart Placement / Internship Tracker</h1>
+
+    <!-- Add Application -->
+    <section class="form-area">
+        <h2>Fill Application</h2>
+
+        <form id="appForm">
+            <div class="form-grid">
+                <input type="text" id="company" placeholder="Company Name" required>
+                <input type="text" id="role" placeholder="Role / Position" required>
+
+                <select id="stage" required>
+                    <option value="">Select Stage</option>
+                    <option value="Applied">Applied</option>
+                    <option value="Online Assessment">Online Assessment</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Offer">Offer</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+                <select id="result" required>
+                    <option value="">Select Result</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Cleared">Cleared</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+                <input type="date" id="date" required>
+            </div>
+
+            <button type="submit" class="primary-btn">Add Application</button>
+        </form>
+    </section>
+
+   
+    <section class="summary-area">
+        <div>
+            <h3>Total</h3>
+            <p id="totalCount">0</p>
+        </div>
+        <div>
+            <h3>Interviews</h3>
+            <p id="interviewCount">0</p>
+        </div>
+        <div>
+            <h3>Offers</h3>
+            <p id="offerCount">0</p>
+        </div>
+        <div>
+            <h3>Rejected</h3>
+            <p id="rejectCount">0</p>
+        </div>
+    </section>
+
+    <!-- Applications List -->
+    <section class="list-area">
+        <h2>Applications</h2>
+        <div id="cardContainer"></div>
+    </section>
+
+<script src="index.js"></script>
+<link rel="stylesheet" href="index.css">
+</body>
+</html>
